@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 296" role="img" aria-label="A joint probability tree: splits like a decision tree, with independent distributions in every leaf">
+<defs>
+<marker id="jpt-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowhead"/></marker>
+</defs>
+<rect class="box-accent" x="330" y="14" width="200" height="44" rx="22"/>
+<text x="430" y="42" text-anchor="middle" font-size="14" font-weight="700" font-family="JetBrains Mono, monospace">split: x < 3.2 ?</text>
+<path class="edge" d="M430.0 58.0 L190.0 104.0" marker-end="url(#jpt-arrow)"/>
+<text x="276.0" y="84" text-anchor="middle" font-size="12.5" font-weight="700" class="muted">yes</text>
+<rect class="box" x="20" y="104" width="340" height="120" rx="12"/>
+<text x="36" y="126" text-anchor="start" font-size="13" font-weight="700">leaf · 62% of the rows</text>
+<text x="36" y="148" text-anchor="start" font-size="12" font-weight="normal" class="muted">independent distributions:</text>
+<rect class="box-accent" x="36" y="160" width="150" height="34" rx="8"/><text x="111" y="182" text-anchor="middle" font-size="12.5" font-weight="normal" font-family="JetBrains Mono, monospace">Nyga(x)</text>
+<text x="196" y="182" text-anchor="middle" font-size="16" font-weight="700">×</text>
+<rect class="box-accent" x="206" y="160" width="138" height="34" rx="8"/><text x="275" y="182" text-anchor="middle" font-size="12.5" font-weight="normal" font-family="JetBrains Mono, monospace">categorical(y)</text>
+<path class="edge" d="M430.0 58.0 L670.0 104.0" marker-end="url(#jpt-arrow)"/>
+<text x="584.0" y="84" text-anchor="middle" font-size="12.5" font-weight="700" class="muted">no</text>
+<rect class="box" x="500" y="104" width="340" height="120" rx="12"/>
+<text x="516" y="126" text-anchor="start" font-size="13" font-weight="700">leaf · 38% of the rows</text>
+<text x="516" y="148" text-anchor="start" font-size="12" font-weight="normal" class="muted">independent distributions:</text>
+<rect class="box-accent" x="516" y="160" width="150" height="34" rx="8"/><text x="591" y="182" text-anchor="middle" font-size="12.5" font-weight="normal" font-family="JetBrains Mono, monospace">Nyga(x)</text>
+<text x="676" y="182" text-anchor="middle" font-size="16" font-weight="700">×</text>
+<rect class="box-accent" x="686" y="160" width="138" height="34" rx="8"/><text x="755" y="182" text-anchor="middle" font-size="12.5" font-weight="normal" font-family="JetBrains Mono, monospace">categorical(y)</text>
+<text x="430" y="266" text-anchor="middle" font-size="12.5" font-weight="normal" class="muted">Like a decision tree, but every leaf keeps a full distribution: a JPT is a smooth, decomposable and</text>
+<text x="430" y="284" text-anchor="middle" font-size="12.5" font-weight="normal" class="muted">deterministic circuit, so every query of the table above is tractable on it, the mode included.</text>
+</svg>

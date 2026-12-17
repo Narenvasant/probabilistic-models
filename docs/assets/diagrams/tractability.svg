@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" role="img" aria-label="Which structural property each query needs">
+<text x="20" y="30" text-anchor="start" font-size="13" font-weight="800">query</text>
+<text x="330" y="30" text-anchor="middle" font-size="13" font-weight="800">smooth</text>
+<text x="470" y="30" text-anchor="middle" font-size="13" font-weight="800">decomposable</text>
+<text x="610" y="30" text-anchor="middle" font-size="13" font-weight="800">deterministic*</text>
+<rect class="box" x="10" y="52" width="630" height="32" rx="8"/>
+<text x="24" y="73" text-anchor="start" font-size="13" font-weight="normal">likelihood p(x)</text>
+<text x="330" y="73" text-anchor="middle" font-size="13" font-weight="normal" class="muted">–</text>
+<text x="470" y="73" text-anchor="middle" font-size="13" font-weight="normal" class="muted">–</text>
+<text x="610" y="73" text-anchor="middle" font-size="13" font-weight="normal" class="muted">–</text>
+<rect class="box" x="10" y="90" width="630" height="32" rx="8"/>
+<text x="24" y="111" text-anchor="start" font-size="13" font-weight="normal">sampling</text>
+<circle cx="330" cy="106" r="10" style="fill:var(--series-1)"/>
+<text x="330" y="111" text-anchor="middle" font-size="12" font-weight="800" style="fill:#ffffff">✓</text>
+<circle cx="470" cy="106" r="10" style="fill:var(--series-1)"/>
+<text x="470" y="111" text-anchor="middle" font-size="12" font-weight="800" style="fill:#ffffff">✓</text>
+<text x="610" y="111" text-anchor="middle" font-size="13" font-weight="normal" class="muted">–</text>
+<rect class="box" x="10" y="128" width="630" height="32" rx="8"/>
+<text x="24" y="149" text-anchor="start" font-size="13" font-weight="normal">probability of an event</text>
+<circle cx="330" cy="144" r="10" style="fill:var(--series-1)"/>
+<text x="330" y="149" text-anchor="middle" font-size="12" font-weight="800" style="fill:#ffffff">✓</text>
+<circle cx="470" cy="144" r="10" style="fill:var(--series-1)"/>
+<text x="470" y="149" text-anchor="middle" font-size="12" font-weight="800" style="fill:#ffffff">✓</text>
+<text x="610" y="149" text-anchor="middle" font-size="13" font-weight="normal" class="muted">–</text>
+<rect class="box" x="10" y="166" width="630" height="32" rx="8"/>
+<text x="24" y="187" text-anchor="start" font-size="13" font-weight="normal">marginal distribution</text>
+<circle cx="330" cy="182" r="10" style="fill:var(--series-1)"/>
+<text x="330" y="187" text-anchor="middle" font-size="12" font-weight="800" style="fill:#ffffff">✓</text>
+<circle cx="470" cy="182" r="10" style="fill:var(--series-1)"/>
+<text x="470" y="187" text-anchor="middle" font-size="12" font-weight="800" style="fill:#ffffff">✓</text>
+<text x="610" y="187" text-anchor="middle" font-size="13" font-weight="normal" class="muted">–</text>
+<rect class="box" x="10" y="204" width="630" height="32" rx="8"/>
+<text x="24" y="225" text-anchor="start" font-size="13" font-weight="normal">conditional distribution</text>
+<circle cx="330" cy="220" r="10" style="fill:var(--series-1)"/>
+<text x="330" y="225" text-anchor="middle" font-size="12" font-weight="800" style="fill:#ffffff">✓</text>
+<circle cx="470" cy="220" r="10" style="fill:var(--series-1)"/>
+<text x="470" y="225" text-anchor="middle" font-size="12" font-weight="800" style="fill:#ffffff">✓</text>
+<text x="610" y="225" text-anchor="middle" font-size="13" font-weight="normal" class="muted">–</text>
+<rect class="box" x="10" y="242" width="630" height="32" rx="8"/>
+<text x="24" y="263" text-anchor="start" font-size="13" font-weight="normal">moments (mean, variance)</text>
+<circle cx="330" cy="258" r="10" style="fill:var(--series-1)"/>
+<text x="330" y="263" text-anchor="middle" font-size="12" font-weight="800" style="fill:#ffffff">✓</text>
+<circle cx="470" cy="258" r="10" style="fill:var(--series-1)"/>
+<text x="470" y="263" text-anchor="middle" font-size="12" font-weight="800" style="fill:#ffffff">✓</text>
+<text x="610" y="263" text-anchor="middle" font-size="13" font-weight="normal" class="muted">–</text>
+<rect class="box" x="10" y="280" width="630" height="32" rx="8"/>
+<text x="24" y="301" text-anchor="start" font-size="13" font-weight="normal">mode</text>
+<circle cx="330" cy="296" r="10" style="fill:var(--series-1)"/>
+<text x="330" y="301" text-anchor="middle" font-size="12" font-weight="800" style="fill:#ffffff">✓</text>
+<circle cx="470" cy="296" r="10" style="fill:var(--series-1)"/>
+<text x="470" y="301" text-anchor="middle" font-size="12" font-weight="800" style="fill:#ffffff">✓</text>
+<circle cx="610" cy="296" r="10" style="fill:var(--series-1)"/>
+<text x="610" y="301" text-anchor="middle" font-size="12" font-weight="800" style="fill:#ffffff">✓</text>
+<rect class="box" x="10" y="318" width="630" height="32" rx="8"/>
+<text x="24" y="339" text-anchor="start" font-size="13" font-weight="normal">do(x): causal effect</text>
+<circle cx="330" cy="334" r="10" style="fill:var(--series-1)"/>
+<text x="330" y="339" text-anchor="middle" font-size="12" font-weight="800" style="fill:#ffffff">✓</text>
+<circle cx="470" cy="334" r="10" style="fill:var(--series-1)"/>
+<text x="470" y="339" text-anchor="middle" font-size="12" font-weight="800" style="fill:#ffffff">✓</text>
+<circle cx="610" cy="334" r="10" style="fill:var(--series-1)"/>
+<text x="610" y="339" text-anchor="middle" font-size="12" font-weight="800" style="fill:#ffffff">✓</text>
+<text x="10" y="372" text-anchor="start" font-size="11.5" font-weight="normal" class="muted">* for do(x): deterministic in the cause's support only (support determinism). A query on a circuit without</text>
+<text x="10" y="388" text-anchor="start" font-size="11.5" font-weight="normal" class="muted">the property it needs raises IntractableError instead of returning a number that is not the answer.</text>
+</svg>

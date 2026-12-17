@@ -1,0 +1,407 @@
+/* ---------- colour tokens ---------- */
+:root,
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #1757ac;
+  --md-primary-fg-color--light: #2370cd;
+  --md-primary-fg-color--dark: #0e3d7e;
+  --md-primary-bg-color: #ffffff;
+  --md-accent-fg-color: #f47230;
+  --md-typeset-a-color: #1b64be;
+
+  --surface-1: #ffffff;
+  --surface-2: #f6f8fb;
+  --ink-1: #191919;
+  --ink-2: #666666;
+  --grid: #e7e7e7;
+  --axis: #c2c2c2;
+  --hairline: rgba(11, 11, 11, 0.10);
+
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --series-3: #00b894;
+  --series-4: #f2a600;
+  --neutral: #9c9c9c;
+
+  --seq-0: #f2f7fe;
+  --seq-1: #cce3fd;
+  --seq-2: #84b9f3;
+  --seq-3: #338ced;
+  --seq-4: #1b64be;
+  --seq-5: #0e3d7e;
+  --seq-o-0: #fff4ee;
+  --seq-o-1: #fcd6c2;
+  --seq-o-2: #f8a47a;
+  --seq-o-3: #f47230;
+  --seq-o-4: #c4521a;
+  --seq-o-5: #7f3208;
+
+  --node-fill: #eef5fd;
+  --node-stroke: #1b64be;
+  --edge: #3d3d3d;
+  --cut: #ec4647;
+  --hero-from: #0e3d7e;
+  --hero-to: #2370cd;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-hue: 220;
+  --md-default-bg-color: #121417;
+  --md-primary-fg-color: #121417;
+  --md-primary-fg-color--light: #1c2027;
+  --md-primary-fg-color--dark: #0b0c0f;
+  --md-accent-fg-color: #e76624;
+  --md-typeset-a-color: #6aabf1;
+
+  --surface-1: #191919;
+  --surface-2: #1d2128;
+  --ink-1: #efefef;
+  --ink-2: #9c9c9c;
+  --grid: #303030;
+  --axis: #474747;
+  --hairline: rgba(255, 255, 255, 0.10);
+
+  --series-1: #338ced;
+  --series-2: #e76624;
+  --series-3: #00a888;
+  --series-4: #d28e05;
+  --neutral: #6b6b6b;
+
+  --seq-0: #1d2633;
+  --seq-1: #0f4a96;
+  --seq-2: #1b64be;
+  --seq-3: #338ced;
+  --seq-4: #84b9f3;
+  --seq-5: #cce3fd;
+  --seq-o-0: #2b211d;
+  --seq-o-1: #7f3208;
+  --seq-o-2: #c4521a;
+  --seq-o-3: #e76624;
+  --seq-o-4: #f8a47a;
+  --seq-o-5: #fcd6c2;
+
+  --node-fill: #16263b;
+  --node-stroke: #6aabf1;
+  --edge: #cfcfcf;
+  --cut: #eb6263;
+  --hero-from: #0b1f3d;
+  --hero-to: #15407a;
+}
+
+/* ---------- header ---------- */
+.md-header {
+  box-shadow: none;
+  border-bottom: 1px solid var(--hairline);
+}
+.md-tabs {
+  border-bottom: 1px solid var(--hairline);
+}
+.md-header__title {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* ---------- typography ---------- */
+.md-typeset h1 {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--ink-1);
+}
+.md-typeset h2 {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-top: 2.2em;
+}
+.md-typeset .lead {
+  font-size: 1.12em;
+  color: var(--ink-2);
+  line-height: 1.6;
+}
+
+/* ---------- hero ---------- */
+.hero {
+  margin: -0.8rem -0.8rem 2rem;
+  padding: 3.2rem 2rem 2.6rem;
+  border-radius: 0 0 1rem 1rem;
+  background: linear-gradient(135deg, var(--hero-from), var(--hero-to));
+  color: #ffffff;
+}
+.md-typeset .hero h1 {
+  color: #ffffff;
+  font-size: 2.9rem;
+  margin: 0 0 0.6rem;
+  font-family: "JetBrains Mono", monospace;
+  font-weight: 700;
+}
+.md-typeset .hero p {
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 1.05rem;
+  max-width: 44rem;
+}
+.md-typeset .hero .md-button {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.7);
+  margin: 0.4rem 0.6rem 0 0;
+}
+.md-typeset .hero .md-button--primary {
+  background: #ffffff;
+  color: var(--hero-from);
+  border-color: #ffffff;
+}
+
+/* ---------- stat tiles ---------- */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  gap: 0.8rem;
+  margin: 1.4rem 0 2rem;
+}
+.stat {
+  background: var(--surface-2);
+  border: 1px solid var(--hairline);
+  border-radius: 0.7rem;
+  padding: 1rem 1.1rem;
+}
+.stat .value {
+  display: block;
+  font-size: 1.9rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--ink-1);
+  line-height: 1.1;
+}
+.stat .label {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.75rem;
+  color: var(--ink-2);
+  line-height: 1.35;
+}
+
+/* ---------- cards ---------- */
+.md-typeset .grid.cards > ul > li,
+.md-typeset .grid > .card {
+  border-radius: 0.7rem;
+  border: 1px solid var(--hairline);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.md-typeset .grid.cards > ul > li:hover,
+.md-typeset .grid > .card:hover {
+  border-color: var(--md-typeset-a-color);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* ---------- figures, diagrams, videos ---------- */
+.md-typeset figure {
+  margin: 1.6em auto;
+}
+.md-typeset figcaption {
+  color: var(--ink-2);
+  font-size: 0.78rem;
+  max-width: 46rem;
+  margin: 0.6em auto 0;
+}
+.diagram {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1.2rem 0;
+}
+.diagram svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+.diagram svg text {
+  font-family: Inter, system-ui, sans-serif;
+  fill: var(--ink-1);
+}
+.diagram .muted {
+  fill: var(--ink-2);
+}
+.diagram .node {
+  fill: var(--node-fill);
+  stroke: var(--node-stroke);
+  stroke-width: 2;
+}
+.diagram .box {
+  fill: var(--surface-2);
+  stroke: var(--hairline);
+  stroke-width: 1.5;
+}
+.diagram .box-accent {
+  fill: var(--node-fill);
+  stroke: var(--node-stroke);
+  stroke-width: 2;
+}
+.diagram .edge {
+  stroke: var(--edge);
+  stroke-width: 2;
+  fill: none;
+}
+.diagram .edge-cut {
+  stroke: var(--cut);
+  stroke-width: 2;
+  stroke-dasharray: 5 5;
+  fill: none;
+}
+.diagram .arrowhead {
+  fill: var(--edge);
+}
+.diagram .cut-mark {
+  stroke: var(--cut);
+  stroke-width: 2.5;
+}
+.diagram .accent {
+  fill: var(--node-stroke);
+}
+.diagram .accent-text {
+  fill: var(--md-typeset-a-color) !important;
+  font-weight: 700;
+}
+.diagram .hidden-node {
+  fill: none;
+  stroke: var(--ink-2);
+  stroke-width: 2;
+  stroke-dasharray: 4 4;
+}
+.diagram .series-1 { fill: var(--series-1); }
+.diagram .series-2 { fill: var(--series-2); }
+.diagram .series-3 { fill: var(--series-3); }
+.diagram .series-4 { fill: var(--series-4); }
+
+.video {
+  position: relative;
+  border-radius: 0.8rem;
+  overflow: hidden;
+  border: 1px solid var(--hairline);
+  background: #000;
+  margin: 1.2rem 0 0.4rem;
+}
+.video video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* ---------- charts ---------- */
+.chart {
+  width: 100%;
+  min-height: 12rem;
+  margin: 1rem 0 0.4rem;
+}
+.chart .vega-embed {
+  width: 100%;
+}
+.chart .vega-embed summary {
+  opacity: 0.6;
+}
+.chart-note {
+  font-size: 0.75rem;
+  color: var(--ink-2);
+  margin-top: 0.2rem;
+}
+.chart-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.6rem 0;
+}
+.chart-controls button {
+  font: inherit;
+  font-size: 0.72rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--hairline);
+  background: var(--surface-2);
+  color: var(--ink-1);
+  cursor: pointer;
+}
+.chart-controls button[aria-pressed="true"] {
+  background: var(--md-typeset-a-color);
+  border-color: var(--md-typeset-a-color);
+  color: #ffffff;
+}
+#vg-tooltip-element {
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 12px;
+  border-radius: 6px;
+}
+
+/* ---------- tables and badges ---------- */
+.md-typeset table:not([class]) {
+  font-size: 0.72rem;
+  border-radius: 0.5rem;
+}
+.md-typeset table:not([class]) th {
+  font-weight: 700;
+}
+.badge {
+  display: inline-block;
+  font-size: 0.66rem;
+  font-weight: 700;
+  padding: 0.05rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid var(--hairline);
+  background: var(--surface-2);
+  color: var(--ink-2);
+  vertical-align: middle;
+}
+.badge.good {
+  color: #ffffff;
+  background: var(--series-1);
+  border-color: var(--series-1);
+}
+
+/* ---------- timeline ---------- */
+.timeline {
+  border-left: 2px solid var(--hairline);
+  margin: 1.4rem 0 1.4rem 0.4rem;
+  padding-left: 1.4rem;
+}
+.timeline .event {
+  position: relative;
+  margin-bottom: 1.1rem;
+}
+.timeline .event::before {
+  content: "";
+  position: absolute;
+  left: -1.83rem;
+  top: 0.35rem;
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  background: var(--md-typeset-a-color);
+  border: 2px solid var(--md-default-bg-color);
+}
+.timeline .date {
+  font-size: 0.7rem;
+  color: var(--ink-2);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.timeline .title {
+  font-weight: 700;
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .hero h1 {
+    font-size: 2rem;
+  }
+  .hero {
+    padding: 2.2rem 1.2rem 2rem;
+  }
+}
+
+/* ---------- video grid ---------- */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
+  gap: 0 1.2rem;
+}
+.video-grid figure {
+  margin: 0.6rem 0 1rem;
+}
+.video-grid figcaption {
+  text-align: left;
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 310" role="img" aria-label="A probabilistic circuit: a product of a Gaussian mixture over x and a Gaussian over y">
+<defs>
+<marker id="units-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowhead"/></marker>
+</defs>
+<path class="edge" d="M312.6 63.4 L217.4 136.6" marker-end="url(#units-arrow)"/>
+<path class="edge" d="M346.8 64.2 L446.3 148.4" marker-end="url(#units-arrow)"/>
+<path class="edge" d="M187.1 167.8 L130.6 245.4" marker-end="url(#units-arrow)"/>
+<path class="edge" d="M212.9 167.8 L269.4 245.4" marker-end="url(#units-arrow)"/>
+<circle class="box-accent" cx="330" cy="50" r="20"/><text x="330" y="57" text-anchor="middle" font-size="20" font-weight="700">×</text>
+<circle class="box-accent" cx="200" cy="150" r="20"/><text x="200" y="157" text-anchor="middle" font-size="20" font-weight="700">+</text>
+<rect class="box" x="72.0" y="244" width="96" height="32" rx="8"/><text x="120" y="265" text-anchor="middle" font-size="12.5" font-weight="normal" font-family="JetBrains Mono, monospace">N(0, 1)</text>
+<rect class="box" x="232.0" y="244" width="96" height="32" rx="8"/><text x="280" y="265" text-anchor="middle" font-size="12.5" font-weight="normal" font-family="JetBrains Mono, monospace">N(2, 1)</text>
+<rect class="box" x="412.0" y="144" width="96" height="32" rx="8"/><text x="460" y="165" text-anchor="middle" font-size="12.5" font-weight="normal" font-family="JetBrains Mono, monospace">N(1, 2)</text>
+<text x="140" y="205" text-anchor="start" font-size="13" font-weight="normal" class="muted">0.3</text>
+<text x="250" y="205" text-anchor="start" font-size="13" font-weight="normal" class="muted">0.7</text>
+<text x="118" y="296" text-anchor="middle" font-size="12" font-weight="normal" class="muted">over x</text>
+<text x="280" y="296" text-anchor="middle" font-size="12" font-weight="normal" class="muted">over x</text>
+<text x="460" y="196" text-anchor="middle" font-size="12" font-weight="normal" class="muted">over y</text>
+<text x="362" y="46" text-anchor="start" font-size="12.5" font-weight="normal" class="muted">product: x and y independent</text>
+<text x="232" y="146" text-anchor="start" font-size="12.5" font-weight="normal" class="muted">sum: a mixture</text>
+<text x="600" y="60" text-anchor="start" font-size="15" font-weight="800">Three kinds of unit</text>
+<circle class="box-accent" cx="620" cy="100" r="17"/><text x="620" y="107" text-anchor="middle" font-size="20" font-weight="700">+</text>
+<text x="654" y="98" text-anchor="start" font-size="14" font-weight="700">sum</text>
+<text x="654" y="117" text-anchor="start" font-size="12" font-weight="normal" class="muted">a weighted mixture of its children; weights sum to 1</text>
+<circle class="box-accent" cx="620" cy="162" r="17"/><text x="620" y="169" text-anchor="middle" font-size="20" font-weight="700">×</text>
+<text x="654" y="160" text-anchor="start" font-size="14" font-weight="700">product</text>
+<text x="654" y="179" text-anchor="start" font-size="12" font-weight="normal" class="muted">independent parts, multiplied</text>
+<rect class="box" x="600" y="208" width="40" height="32" rx="8"/><text x="620" y="229" text-anchor="middle" font-size="13" font-weight="normal" font-family="JetBrains Mono, monospace">N</text>
+<text x="654" y="222" text-anchor="start" font-size="14" font-weight="700">leaf</text>
+<text x="654" y="241" text-anchor="start" font-size="12" font-weight="normal" class="muted">a simple distribution over one variable</text>
+<text x="600" y="290" text-anchor="start" font-size="13" font-weight="normal" class="accent-text" font-family="JetBrains Mono, monospace">p(x, y) = [0.3·N(x; 0, 1) + 0.7·N(x; 2, 1)] · N(y; 1, 2)</text>
+</svg>

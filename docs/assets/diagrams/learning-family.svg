@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" role="img" aria-label="The learning methods of the package">
+<defs>
+<marker id="learn-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowhead"/></marker>
+</defs>
+<rect class="box-accent" x="330" y="10" width="340" height="46" rx="23"/>
+<text x="500" y="39" text-anchor="middle" font-size="15.5" font-weight="800">Learn a circuit from data</text>
+<path class="edge" d="M500 58 C 500 80, 170 72, 170 88" marker-end="url(#learn-arrow)"/>
+<rect class="box" x="10" y="92" width="320" height="40" rx="12"/>
+<text x="170" y="117" text-anchor="middle" font-size="14.5" font-weight="800">Structure, top down</text>
+<rect class="box" x="20" y="146" width="300" height="48" rx="10"/>
+<text x="34" y="167" text-anchor="start" font-size="13.5" font-weight="800">JPT</text>
+<text x="34" y="185" text-anchor="start" font-size="11.5" font-weight="normal" class="muted">split where variables get purest</text>
+<rect class="box" x="20" y="202" width="300" height="48" rx="10"/>
+<text x="34" y="223" text-anchor="start" font-size="13.5" font-weight="800">LearnSPN</text>
+<text x="34" y="241" text-anchor="start" font-size="11.5" font-weight="normal" class="muted">rows into clusters, columns apart</text>
+<rect class="box" x="20" y="258" width="300" height="48" rx="10"/>
+<text x="34" y="279" text-anchor="start" font-size="13.5" font-weight="800">Soft LearnSPN</text>
+<text x="34" y="297" text-anchor="start" font-size="11.5" font-weight="normal" class="muted">soft clusters</text>
+<rect class="box" x="20" y="314" width="300" height="48" rx="10"/>
+<text x="34" y="335" text-anchor="start" font-size="13.5" font-weight="800">Cutset networks</text>
+<text x="34" y="353" text-anchor="start" font-size="11.5" font-weight="normal" class="muted">OR trees over variables</text>
+<rect class="box" x="20" y="370" width="300" height="48" rx="10"/>
+<text x="34" y="391" text-anchor="start" font-size="13.5" font-weight="800">Top-down</text>
+<text x="34" y="409" text-anchor="start" font-size="11.5" font-weight="normal" class="muted">a shared split-and-fit scheme</text>
+<path class="edge" d="M500 58 C 500 80, 500 72, 500 88" marker-end="url(#learn-arrow)"/>
+<rect class="box" x="340" y="92" width="320" height="40" rx="12"/>
+<text x="500" y="117" text-anchor="middle" font-size="14.5" font-weight="800">Structure, other ways</text>
+<rect class="box" x="350" y="146" width="300" height="48" rx="10"/>
+<text x="364" y="167" text-anchor="start" font-size="13.5" font-weight="800">Strudel</text>
+<text x="364" y="185" text-anchor="start" font-size="11.5" font-weight="normal" class="muted">greedy, deterministic</text>
+<rect class="box" x="350" y="202" width="300" height="48" rx="10"/>
+<text x="364" y="223" text-anchor="start" font-size="13.5" font-weight="800">Pruning and growing</text>
+<text x="364" y="241" text-anchor="start" font-size="11.5" font-weight="normal" class="muted">sparse circuits</text>
+<rect class="box" x="350" y="258" width="300" height="48" rx="10"/>
+<text x="364" y="279" text-anchor="start" font-size="13.5" font-weight="800">Hidden Chow-Liu tree</text>
+<text x="364" y="297" text-anchor="start" font-size="11.5" font-weight="normal" class="muted">a tree of latent states</text>
+<rect class="box" x="350" y="314" width="300" height="48" rx="10"/>
+<text x="364" y="335" text-anchor="start" font-size="13.5" font-weight="800">Region graphs, XPCs</text>
+<text x="364" y="353" text-anchor="start" font-size="11.5" font-weight="normal" class="muted">random structures</text>
+<rect class="box" x="350" y="370" width="300" height="48" rx="10"/>
+<text x="364" y="391" text-anchor="start" font-size="13.5" font-weight="800">Mixtures, Nyga, kernels</text>
+<text x="364" y="409" text-anchor="start" font-size="11.5" font-weight="normal" class="muted">GMMs, StepMix, uniforms</text>
+<path class="edge" d="M500 58 C 500 80, 830 72, 830 88" marker-end="url(#learn-arrow)"/>
+<rect class="box" x="670" y="92" width="320" height="40" rx="12"/>
+<text x="830" y="117" text-anchor="middle" font-size="14.5" font-weight="800">Parameters</text>
+<rect class="box" x="680" y="146" width="300" height="48" rx="10"/>
+<text x="694" y="167" text-anchor="start" font-size="13.5" font-weight="800">Expectation maximization</text>
+<text x="694" y="185" text-anchor="start" font-size="11.5" font-weight="normal" class="muted">NumPy, JAX, PyTorch</text>
+<rect class="box" x="680" y="202" width="300" height="48" rx="10"/>
+<text x="694" y="223" text-anchor="start" font-size="13.5" font-weight="800">Gradient descent</text>
+<text x="694" y="241" text-anchor="start" font-size="11.5" font-weight="normal" class="muted">JAX, PyTorch</text>
+<rect class="box" x="680" y="258" width="300" height="48" rx="10"/>
+<text x="694" y="279" text-anchor="start" font-size="13.5" font-weight="800">Probabilistic dropout</text>
+<text x="694" y="297" text-anchor="start" font-size="11.5" font-weight="normal" class="muted">regularization</text>
+<rect class="box" x="680" y="314" width="300" height="48" rx="10"/>
+<text x="694" y="335" text-anchor="start" font-size="13.5" font-weight="800">Entropy, data softening</text>
+<text x="694" y="353" text-anchor="start" font-size="11.5" font-weight="normal" class="muted">tractable regularizers</text>
+<rect class="box" x="680" y="370" width="300" height="48" rx="10"/>
+<text x="694" y="391" text-anchor="start" font-size="13.5" font-weight="800">Progressive circuits</text>
+<text x="694" y="409" text-anchor="start" font-size="11.5" font-weight="normal" class="muted">one column per task</text>
+</svg>

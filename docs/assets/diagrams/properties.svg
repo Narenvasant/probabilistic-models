@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" role="img" aria-label="The three structural properties of probabilistic circuits and the queries they make tractable">
+<defs>
+<marker id="props-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowhead"/></marker>
+</defs>
+<rect class="box" x="10" y="10" width="310" height="300" rx="14"/>
+<text x="26" y="38" text-anchor="start" font-size="16" font-weight="800">Smoothness</text>
+<text x="26" y="58" text-anchor="start" font-size="12" font-weight="normal" class="muted">a sum's children cover the same variables</text>
+<circle class="box-accent" cx="92" cy="110" r="18"/><text x="92" y="117" text-anchor="middle" font-size="20" font-weight="700">+</text>
+<path class="edge" d="M82.5 127.6 L61.6 165.9" marker-end="url(#props-arrow)"/>
+<rect class="box" x="21.0" y="180" width="66" height="32" rx="8"/><text x="54" y="201" text-anchor="middle" font-size="12.5" font-weight="normal" font-family="JetBrains Mono, monospace">x</text>
+<path class="edge" d="M101.5 127.6 L122.4 165.9" marker-end="url(#props-arrow)"/>
+<rect class="box" x="97.0" y="180" width="66" height="32" rx="8"/><text x="130" y="201" text-anchor="middle" font-size="12.5" font-weight="normal" font-family="JetBrains Mono, monospace">x</text>
+<text x="92" y="250" text-anchor="middle" font-size="24" font-weight="800" style="fill:var(--series-3)">✓</text>
+<circle class="box-accent" cx="242" cy="110" r="18"/><text x="242" y="117" text-anchor="middle" font-size="20" font-weight="700">+</text>
+<path class="edge" d="M232.5 127.6 L211.6 165.9" marker-end="url(#props-arrow)"/>
+<rect class="box" x="171.0" y="180" width="66" height="32" rx="8"/><text x="204" y="201" text-anchor="middle" font-size="12.5" font-weight="normal" font-family="JetBrains Mono, monospace">x</text>
+<path class="edge" d="M251.5 127.6 L272.4 165.9" marker-end="url(#props-arrow)"/>
+<rect class="box" x="247.0" y="180" width="66" height="32" rx="8"/><text x="280" y="201" text-anchor="middle" font-size="12.5" font-weight="normal" font-family="JetBrains Mono, monospace">y</text>
+<text x="242" y="250" text-anchor="middle" font-size="24" font-weight="800" style="fill:var(--series-2)">✗</text>
+<text x="26" y="284" text-anchor="start" font-size="11.5" font-weight="normal" class="muted">makes tractable:</text>
+<text x="26" y="300" text-anchor="start" font-size="12" font-weight="700">marginals, conditionals, moments</text>
+<rect class="box" x="340" y="10" width="310" height="300" rx="14"/>
+<text x="356" y="38" text-anchor="start" font-size="16" font-weight="800">Decomposability</text>
+<text x="356" y="58" text-anchor="start" font-size="12" font-weight="normal" class="muted">a product's children share no variable</text>
+<circle class="box-accent" cx="422" cy="110" r="18"/><text x="422" y="117" text-anchor="middle" font-size="20" font-weight="700">×</text>
+<path class="edge" d="M412.5 127.6 L391.6 165.9" marker-end="url(#props-arrow)"/>
+<rect class="box" x="351.0" y="180" width="66" height="32" rx="8"/><text x="384" y="201" text-anchor="middle" font-size="12.5" font-weight="normal" font-family="JetBrains Mono, monospace">x</text>
+<path class="edge" d="M431.5 127.6 L452.4 165.9" marker-end="url(#props-arrow)"/>
+<rect class="box" x="427.0" y="180" width="66" height="32" rx="8"/><text x="460" y="201" text-anchor="middle" font-size="12.5" font-weight="normal" font-family="JetBrains Mono, monospace">y</text>
+<text x="422" y="250" text-anchor="middle" font-size="24" font-weight="800" style="fill:var(--series-3)">✓</text>
+<circle class="box-accent" cx="572" cy="110" r="18"/><text x="572" y="117" text-anchor="middle" font-size="20" font-weight="700">×</text>
+<path class="edge" d="M562.5 127.6 L541.6 165.9" marker-end="url(#props-arrow)"/>
+<rect class="box" x="501.0" y="180" width="66" height="32" rx="8"/><text x="534" y="201" text-anchor="middle" font-size="12.5" font-weight="normal" font-family="JetBrains Mono, monospace">x</text>
+<path class="edge" d="M581.5 127.6 L602.4 165.9" marker-end="url(#props-arrow)"/>
+<rect class="box" x="577.0" y="180" width="66" height="32" rx="8"/><text x="610" y="201" text-anchor="middle" font-size="12.5" font-weight="normal" font-family="JetBrains Mono, monospace">x</text>
+<text x="572" y="250" text-anchor="middle" font-size="24" font-weight="800" style="fill:var(--series-2)">✗</text>
+<text x="356" y="284" text-anchor="start" font-size="11.5" font-weight="normal" class="muted">makes tractable:</text>
+<text x="356" y="300" text-anchor="start" font-size="12" font-weight="700">marginals, conditionals, moments</text>
+<rect class="box" x="670" y="10" width="310" height="300" rx="14"/>
+<text x="686" y="38" text-anchor="start" font-size="16" font-weight="800">Determinism</text>
+<text x="686" y="58" text-anchor="start" font-size="12" font-weight="normal" class="muted">a sum's children never overlap in support</text>
+<circle class="box-accent" cx="752" cy="110" r="18"/><text x="752" y="117" text-anchor="middle" font-size="20" font-weight="700">+</text>
+<path class="edge" d="M742.5 127.6 L721.6 165.9" marker-end="url(#props-arrow)"/>
+<rect class="box" x="681.0" y="180" width="66" height="32" rx="8"/><text x="714" y="201" text-anchor="middle" font-size="12.5" font-weight="normal" font-family="JetBrains Mono, monospace">x < 0</text>
+<path class="edge" d="M761.5 127.6 L782.4 165.9" marker-end="url(#props-arrow)"/>
+<rect class="box" x="757.0" y="180" width="66" height="32" rx="8"/><text x="790" y="201" text-anchor="middle" font-size="12.5" font-weight="normal" font-family="JetBrains Mono, monospace">x ≥ 0</text>
+<text x="752" y="250" text-anchor="middle" font-size="24" font-weight="800" style="fill:var(--series-3)">✓</text>
+<circle class="box-accent" cx="902" cy="110" r="18"/><text x="902" y="117" text-anchor="middle" font-size="20" font-weight="700">+</text>
+<path class="edge" d="M892.5 127.6 L871.6 165.9" marker-end="url(#props-arrow)"/>
+<rect class="box" x="831.0" y="180" width="66" height="32" rx="8"/><text x="864" y="201" text-anchor="middle" font-size="12.5" font-weight="normal" font-family="JetBrains Mono, monospace">x ∈ ℝ</text>
+<path class="edge" d="M911.5 127.6 L932.4 165.9" marker-end="url(#props-arrow)"/>
+<rect class="box" x="907.0" y="180" width="66" height="32" rx="8"/><text x="940" y="201" text-anchor="middle" font-size="12.5" font-weight="normal" font-family="JetBrains Mono, monospace">x ∈ ℝ</text>
+<text x="902" y="250" text-anchor="middle" font-size="24" font-weight="800" style="fill:var(--series-2)">✗</text>
+<text x="686" y="284" text-anchor="start" font-size="11.5" font-weight="normal" class="muted">makes tractable:</text>
+<text x="686" y="300" text-anchor="start" font-size="12" font-weight="700">the mode (most likely value)</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 290" role="img" aria-label="A relational circuit: a class circuit and one template for its exchangeable parts, grounded per query">
+<defs>
+<marker id="rel-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowhead"/></marker>
+</defs>
+<rect class="box" x="20" y="20" width="300" height="250" rx="14"/>
+<text x="40" y="48" text-anchor="start" font-size="15" font-weight="800" font-family="JetBrains Mono, monospace">class Scene</text>
+<text x="48" y="78" text-anchor="start" font-size="13" font-weight="normal">· viewpoint</text>
+<text x="48" y="102" text-anchor="start" font-size="13" font-weight="normal">· lighting</text>
+<text x="48" y="126" text-anchor="start" font-size="13" font-weight="normal">· object count  (statistic)</text>
+<text x="40" y="160" text-anchor="start" font-size="13.5" font-weight="700" font-family="JetBrains Mono, monospace">objects: list[Object]</text>
+<rect class="box-accent" x="48" y="176" width="54" height="60" rx="8"/>
+<text x="75" y="200" text-anchor="middle" font-size="11" font-weight="normal">Object</text>
+<text x="75" y="218" text-anchor="middle" font-size="10" font-weight="normal" class="muted">type, size</text>
+<rect class="box-accent" x="112" y="176" width="54" height="60" rx="8"/>
+<text x="139" y="200" text-anchor="middle" font-size="11" font-weight="normal">Object</text>
+<text x="139" y="218" text-anchor="middle" font-size="10" font-weight="normal" class="muted">type, size</text>
+<rect class="box-accent" x="176" y="176" width="54" height="60" rx="8"/>
+<text x="203" y="200" text-anchor="middle" font-size="11" font-weight="normal">Object</text>
+<text x="203" y="218" text-anchor="middle" font-size="10" font-weight="normal" class="muted">type, size</text>
+<rect class="box-accent" x="240" y="176" width="54" height="60" rx="8"/>
+<text x="267" y="200" text-anchor="middle" font-size="11" font-weight="normal">Object</text>
+<text x="267" y="218" text-anchor="middle" font-size="10" font-weight="normal" class="muted">type, size</text>
+<text x="40" y="258" text-anchor="start" font-size="11.5" font-weight="normal" class="muted">exchangeable parts: one template for all</text>
+<path class="edge" d="M330.0 145.0 L420.0 145.0" marker-end="url(#rel-arrow)"/>
+<text x="375" y="132" text-anchor="middle" font-size="12" font-weight="normal" class="muted">fit</text>
+<rect class="box" x="430" y="20" width="340" height="250" rx="14"/>
+<text x="450" y="48" text-anchor="start" font-size="15" font-weight="800">relational circuit</text>
+<circle class="box-accent" cx="600" cy="92" r="18"/><text x="600" y="99" text-anchor="middle" font-size="20" font-weight="700">×</text>
+<path class="edge" d="M584.0 104.1 L524.4 149.1" marker-end="url(#rel-arrow)"/>
+<path class="edge" d="M616.0 104.1 L675.6 149.1" marker-end="url(#rel-arrow)"/>
+<rect class="box-accent" x="450" y="160" width="120" height="40" rx="10"/><text x="510" y="185" text-anchor="middle" font-size="12" font-weight="700">class circuit</text>
+<rect class="box-accent" x="630" y="160" width="120" height="40" rx="10"/><text x="690" y="185" text-anchor="middle" font-size="12" font-weight="700">part template</text>
+<text x="450" y="228" text-anchor="start" font-size="11.5" font-weight="normal" class="muted">attributes and statistics, together;</text>
+<text x="450" y="245" text-anchor="start" font-size="11.5" font-weight="normal" class="muted">a query grounds one copy per part</text>
+<path class="edge" d="M780.0 145.0 L850.0 145.0" marker-end="url(#rel-arrow)"/>
+<rect class="box-accent" x="860" y="95" width="130" height="100" rx="14"/>
+<text x="925" y="130" text-anchor="middle" font-size="13" font-weight="700">grounded</text>
+<text x="925" y="150" text-anchor="middle" font-size="12" font-weight="normal" class="muted">circuit for</text>
+<text x="925" y="168" text-anchor="middle" font-size="12" font-weight="normal" class="muted">this query</text>
+</svg>

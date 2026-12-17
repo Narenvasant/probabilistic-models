@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 315" role="img" aria-label="The same circuit as a rustworkx graph of units and as layers of array operations">
+<defs>
+<marker id="repr-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowhead"/></marker>
+</defs>
+<text x="20" y="28" text-anchor="start" font-size="15" font-weight="800">rustworkx: a graph of units</text>
+<path class="edge" d="M136.8 85.1 L93.2 134.9" marker-end="url(#repr-arrow)"/>
+<path class="edge" d="M163.2 85.1 L206.8 134.9" marker-end="url(#repr-arrow)"/>
+<path class="edge" d="M71.5 168.1 L46.8 220.5" marker-end="url(#repr-arrow)"/>
+<path class="edge" d="M86.7 168.9 L104.7 219.9" marker-end="url(#repr-arrow)"/>
+<path class="edge" d="M213.3 168.9 L195.3 219.9" marker-end="url(#repr-arrow)"/>
+<path class="edge" d="M228.5 168.1 L253.2 220.5" marker-end="url(#repr-arrow)"/>
+<circle class="box-accent" cx="150" cy="70" r="18"/><text x="150" y="77" text-anchor="middle" font-size="20" font-weight="700">+</text>
+<circle class="box-accent" cx="80" cy="150" r="18"/><text x="80" y="157" text-anchor="middle" font-size="20" font-weight="700">×</text>
+<circle class="box-accent" cx="220" cy="150" r="18"/><text x="220" y="157" text-anchor="middle" font-size="20" font-weight="700">×</text>
+<rect class="box" x="14.0" y="219" width="52" height="32" rx="8"/><text x="40" y="240" text-anchor="middle" font-size="12.5" font-weight="normal" font-family="JetBrains Mono, monospace">x₁</text>
+<rect class="box" x="84.0" y="219" width="52" height="32" rx="8"/><text x="110" y="240" text-anchor="middle" font-size="12.5" font-weight="normal" font-family="JetBrains Mono, monospace">y₁</text>
+<rect class="box" x="164.0" y="219" width="52" height="32" rx="8"/><text x="190" y="240" text-anchor="middle" font-size="12.5" font-weight="normal" font-family="JetBrains Mono, monospace">x₂</text>
+<rect class="box" x="234.0" y="219" width="52" height="32" rx="8"/><text x="260" y="240" text-anchor="middle" font-size="12.5" font-weight="normal" font-family="JetBrains Mono, monospace">y₂</text>
+<text x="20" y="285" text-anchor="start" font-size="12" font-weight="normal" class="muted">one Python object per unit:</text>
+<text x="20" y="302" text-anchor="start" font-size="12" font-weight="normal" class="muted">easy to inspect and to change</text>
+<path class="edge" d="M330.0 160.0 L416.0 160.0" marker-end="url(#repr-arrow)"/>
+<text x="375" y="148" text-anchor="middle" font-size="12" font-weight="normal" class="muted">convert</text>
+<text x="450" y="28" text-anchor="start" font-size="15" font-weight="800">layered: one array operation per layer</text>
+<rect class="box-accent" x="450" y="44" width="330" height="52" rx="12"/>
+<text x="470" y="75" text-anchor="start" font-size="13" font-weight="700">sum layer</text>
+<rect class="box" x="663" y="55" width="34" height="30" rx="7"/><text x="680" y="75" text-anchor="middle" font-size="13" font-weight="normal" font-family="JetBrains Mono, monospace">+</text>
+<rect class="box-accent" x="450" y="124" width="330" height="52" rx="12"/>
+<text x="470" y="155" text-anchor="start" font-size="13" font-weight="700">product layer</text>
+<rect class="box" x="642" y="135" width="34" height="30" rx="7"/><text x="659" y="155" text-anchor="middle" font-size="13" font-weight="normal" font-family="JetBrains Mono, monospace">×</text>
+<rect class="box" x="684" y="135" width="34" height="30" rx="7"/><text x="701" y="155" text-anchor="middle" font-size="13" font-weight="normal" font-family="JetBrains Mono, monospace">×</text>
+<rect class="box" x="450" y="209" width="330" height="52" rx="12"/>
+<text x="470" y="240" text-anchor="start" font-size="13" font-weight="700">input layer</text>
+<rect class="box" x="600" y="220" width="34" height="30" rx="7"/><text x="617" y="240" text-anchor="middle" font-size="13" font-weight="normal" font-family="JetBrains Mono, monospace">x₁</text>
+<rect class="box" x="642" y="220" width="34" height="30" rx="7"/><text x="659" y="240" text-anchor="middle" font-size="13" font-weight="normal" font-family="JetBrains Mono, monospace">y₁</text>
+<rect class="box" x="684" y="220" width="34" height="30" rx="7"/><text x="701" y="240" text-anchor="middle" font-size="13" font-weight="normal" font-family="JetBrains Mono, monospace">x₂</text>
+<rect class="box" x="726" y="220" width="34" height="30" rx="7"/><text x="743" y="240" text-anchor="middle" font-size="13" font-weight="normal" font-family="JetBrains Mono, monospace">y₂</text>
+<path class="edge" d="M615.0 108.0 L615.0 96.0" marker-end="url(#repr-arrow)"/>
+<path class="edge" d="M615.0 192.0 L615.0 178.0" marker-end="url(#repr-arrow)"/>
+<text x="450" y="285" text-anchor="start" font-size="12" font-weight="normal" class="muted">every node of a layer computed at once,</text>
+<text x="450" y="302" text-anchor="start" font-size="12" font-weight="normal" class="muted">on NumPy, JAX or PyTorch arrays</text>
+</svg>

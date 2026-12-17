@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 300" role="img" aria-label="A progressive probabilistic circuit: one column per task, newer columns reading from older ones">
+<defs>
+<marker id="prog-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowhead"/></marker>
+</defs>
+<rect class="box" x="40" y="40" width="180" height="200" rx="14"/>
+<text x="130" y="30" text-anchor="middle" font-size="13.5" font-weight="800">task 1</text>
+<circle class="box-accent" cx="130" cy="80" r="16"/><text x="130" y="87" text-anchor="middle" font-size="20" font-weight="700">+</text>
+<path class="edge" d="M120.3 95.1 L94.7 134.9" marker-end="url(#prog-arrow)"/>
+<circle class="box-accent" cx="85" cy="150" r="15"/><text x="85" y="157" text-anchor="middle" font-size="20" font-weight="700">×</text>
+<rect class="box" x="55" y="195" width="60" height="26" rx="6"/>
+<path class="edge" d="M139.7 95.1 L165.3 134.9" marker-end="url(#prog-arrow)"/>
+<circle class="box-accent" cx="175" cy="150" r="15"/><text x="175" y="157" text-anchor="middle" font-size="20" font-weight="700">×</text>
+<rect class="box" x="145" y="195" width="60" height="26" rx="6"/>
+<rect class="box" x="270" y="40" width="180" height="200" rx="14"/>
+<text x="360" y="30" text-anchor="middle" font-size="13.5" font-weight="800">task 2</text>
+<circle class="box-accent" cx="360" cy="80" r="16"/><text x="360" y="87" text-anchor="middle" font-size="20" font-weight="700">+</text>
+<path class="edge" d="M350.3 95.1 L324.7 134.9" marker-end="url(#prog-arrow)"/>
+<circle class="box-accent" cx="315" cy="150" r="15"/><text x="315" y="157" text-anchor="middle" font-size="20" font-weight="700">×</text>
+<rect class="box" x="285" y="195" width="60" height="26" rx="6"/>
+<path class="edge" d="M369.7 95.1 L395.3 134.9" marker-end="url(#prog-arrow)"/>
+<circle class="box-accent" cx="405" cy="150" r="15"/><text x="405" y="157" text-anchor="middle" font-size="20" font-weight="700">×</text>
+<rect class="box" x="375" y="195" width="60" height="26" rx="6"/>
+<path class="edge" style="stroke:var(--series-1)" d="M315.0 150.0 L267.0 150.0" marker-end="url(#prog-arrow)"/>
+<rect class="box-accent" x="500" y="40" width="180" height="200" rx="14"/>
+<text x="590" y="30" text-anchor="middle" font-size="13.5" font-weight="800">task 3</text>
+<circle class="box-accent" cx="590" cy="80" r="16"/><text x="590" y="87" text-anchor="middle" font-size="20" font-weight="700">+</text>
+<path class="edge" d="M580.3 95.1 L554.7 134.9" marker-end="url(#prog-arrow)"/>
+<circle class="box-accent" cx="545" cy="150" r="15"/><text x="545" y="157" text-anchor="middle" font-size="20" font-weight="700">×</text>
+<rect class="box" x="515" y="195" width="60" height="26" rx="6"/>
+<path class="edge" d="M599.7 95.1 L625.3 134.9" marker-end="url(#prog-arrow)"/>
+<circle class="box-accent" cx="635" cy="150" r="15"/><text x="635" y="157" text-anchor="middle" font-size="20" font-weight="700">×</text>
+<rect class="box" x="605" y="195" width="60" height="26" rx="6"/>
+<path class="edge" style="stroke:var(--series-1)" d="M545.0 150.0 L497.0 150.0" marker-end="url(#prog-arrow)"/>
+<text x="40" y="270" text-anchor="start" font-size="12" font-weight="normal" class="muted">Each new task gets a fresh column, a copy of the template; edges only run from newer columns to older ones,</text>
+<text x="40" y="287" text-anchor="start" font-size="12" font-weight="normal" class="muted">so learning a new task never changes what the earlier ones learned.</text>
+</svg>

@@ -1,0 +1,125 @@
+site_name: Probabilistic models in CRAM
+site_description: >-
+  A visual tour of krrood-probabilistic-models, CRAM's package for probabilistic circuits:
+  exact, fast answers to probabilistic and causal questions, learned from data.
+site_author: Naren Vasantakumaar
+site_url: https://narenvasant.github.io/probabilistic-models/
+repo_url: https://github.com/Narenvasant/probabilistic-models
+repo_name: Narenvasant/probabilistic-models
+copyright: >-
+  A visual tour of <a href="https://github.com/cram2/cognitive_robot_abstract_machine/tree/main/krrood/krrood-probabilistic-models">krrood-probabilistic-models</a>,
+  written by Tom Schierenbeck and contributors. Official documentation:
+  <a href="https://cram2.github.io/cognitive_robot_abstract_machine/probabilistic_model/intro.html">cram2.github.io</a>.
+
+theme:
+  name: material
+  custom_dir: overrides
+  logo: assets/logo.svg
+  favicon: assets/logo.svg
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.instant
+    - navigation.instant.progress
+    - toc.follow
+    - content.code.copy
+    - content.tooltips
+    - search.suggest
+    - search.highlight
+  icon:
+    repo: fontawesome/brands/github
+
+nav:
+  - Home: index.md
+  - Queries: queries.md
+  - Circuits: circuits.md
+  - Representations: representations.md
+  - Distributions: distributions.md
+  - Learning: learning.md
+  - Graphical models: graphical-models.md
+  - Relational: relational.md
+  - Causality: causality.md
+  - Credits: credits.md
+
+plugins:
+  - search
+  - glightbox:
+      touchNavigation: true
+      skip_classes:
+        - no-lightbox
+  - minify:
+      minify_html: true
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.betterem
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets:
+      base_path: [docs]
+      check_paths: true
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+extra_css:
+  - assets/stylesheets/extra.css
+  - https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css
+
+extra_javascript:
+  - assets/javascripts/katex.js
+  - https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js
+  - https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js
+  - https://cdn.jsdelivr.net/npm/vega@5.30.0/build/vega.min.js
+  - https://cdn.jsdelivr.net/npm/vega-lite@5.21.0/build/vega-lite.min.js
+  - https://cdn.jsdelivr.net/npm/vega-embed@6.26.0/build/vega-embed.min.js
+  - assets/javascripts/charts.js
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/cram2/cognitive_robot_abstract_machine
+      name: CRAM on GitHub
+    - icon: material/book-open-variant
+      link: https://cram2.github.io/cognitive_robot_abstract_machine/probabilistic_model/intro.html
+      name: Official documentation
+    - icon: material/arrow-decision-outline
+      link: https://narenvasant.github.io/do-causality/
+      name: do(causality)
